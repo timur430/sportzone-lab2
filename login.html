@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вход — SportZone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+  <main class="login-screen">
+    <section class="form-panel login-panel">
+      <a class="logo login-logo" href="index.html">SPORT<span>ZONE</span></a>
+      <h2>Вход в аккаунт</h2>
+      <form action="https://httpbin.org/post" method="post">
+        <label for="login">Логин</label>
+        <input id="login" name="login" type="text" placeholder="Введите логин" required>
+        <label for="password">Пароль</label>
+        <input id="password" name="password" type="password" placeholder="Введите пароль" required>
+        <label class="choice"><input type="checkbox" name="remember" value="yes"> Запомнить меня</label>
+        <p class="form-note">Учебная форма. Не вводите настоящий пароль: данные отправляются на httpbin.org.</p>
+        <button class="button" type="submit">Войти</button>
+      </form>
+      <a class="back-link" href="index.html">← На главную</a>
+    </section>
+  </main>
+</body>
+</html>

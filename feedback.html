@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Обратная связь — SportZone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="home">
+    <div class="container header-inner">
+      <a class="logo" href="index.html#home">SPORT<span>ZONE</span></a>
+      <nav><a href="index.html#home">Главная</a><a href="index.html#catalog">Каталог</a><a href="index.html#prices">Цены</a><a href="index.html#about">О нас</a><a href="index.html#contacts">Контакты</a><a href="feedback.html">Обратная связь</a><a href="login.html">Войти</a></nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="form-panel">
+      <p class="eyebrow">SPORTZONE</p>
+      <h2>Обратная связь</h2>
+      <p>Расскажите нам о вашем опыте или предложите, как улучшить магазин.</p>
+      <form action="https://httpbin.org/post" method="post" enctype="multipart/form-data">
+        <label for="fullname">ФИО</label>
+        <input id="fullname" name="fullname" type="text" placeholder="Иванов Иван Иванович" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="mail@example.com" required>
+        <fieldset>
+          <legend>Откуда узнали о нас?</legend>
+          <label class="choice"><input type="radio" name="source" value="search" required> Поисковая система</label>
+          <label class="choice"><input type="radio" name="source" value="social"> Социальные сети</label>
+          <label class="choice"><input type="radio" name="source" value="friends"> От друзей</label>
+        </fieldset>
+        <label for="type">Тип обращения</label>
+        <select id="type" name="type" required>
+          <option value="" disabled selected>Выберите тип обращения</option>
+          <option value="complaint">Жалоба</option>
+          <option value="suggestion">Предложение</option>
+        </select>
+        <label for="message">Текст сообщения</label>
+        <textarea id="message" name="message" rows="6" placeholder="Ваше сообщение" required></textarea>
+        <label for="attachment">Вложения</label>
+        <input id="attachment" name="attachment" type="file">
+        <label class="choice"><input type="checkbox" name="consent" value="yes" required> Даю согласие на обработку персональных данных</label>
+        <p class="form-note">Учебная форма: используйте вымышленные данные и тестовые файлы. Данные отправляются на httpbin.org.</p>
+        <button class="button" type="submit">Отправить</button>
+      </form>
+    </section>
+  </main>
+  <footer id="contacts"><div class="container footer-inner"><div><a class="logo" href="index.html#home">SPORT<span>ZONE</span></a><p>© 2026 SportZone.</p></div><div><h3>Контакты</h3><p>Почта: <a href="mailto:sportzone@example.com">sportzone@example.com</a></p><p>Режим работы: ежедневно, 10:00–20:00</p><p>Контактные данные демонстрационные.</p></div></div></footer>
+</body>
+</html>

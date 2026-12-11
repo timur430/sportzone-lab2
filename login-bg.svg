@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#142a29"/><stop offset="1" stop-color="#39704a"/></linearGradient><pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#b7ee65" stroke-opacity=".08"/></pattern></defs>
+<path fill="url(#bg)" d="M0 0h1600v1000H0z"/><path fill="url(#grid)" d="M0 0h1600v1000H0z"/>
+<g transform="translate(270 260) rotate(-35)" fill="#b7ee65" opacity=".55"><rect x="-145" y="-15" width="290" height="30" rx="12"/><rect x="-160" y="-75" width="55" height="150" rx="12"/><rect x="105" y="-75" width="55" height="150" rx="12"/><rect x="-195" y="-55" width="35" height="110" rx="8"/><rect x="160" y="-55" width="35" height="110" rx="8"/></g>
+<g transform="translate(1300 730)" opacity=".6"><circle r="160" fill="#b7ee65"/><g fill="none" stroke="#193b36" stroke-width="8"><path d="M-160 0H160M0 -160V160M-110 -116Q65 0 -110 116M110 -116Q-65 0 110 116"/></g></g>
+<g fill="none" stroke="#b7ee65" opacity=".22" stroke-width="5"><circle cx="1450" cy="100" r="210"/><circle cx="1450" cy="100" r="260"/><path d="M0 900L480 420M0 980L520 460"/></g></svg>
